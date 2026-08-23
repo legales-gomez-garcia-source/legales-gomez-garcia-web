@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://legales-gomez-garcia.vercel.app/sitemap.xml
+Sitemap: https://legalesgomezgarcia.com/sitemap.xml
