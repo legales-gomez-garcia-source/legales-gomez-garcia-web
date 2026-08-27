@@ -1,0 +1,1378 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legales Gómez García — Abogados | Asesoría jurídica empresarial en Colombia</title>
+<meta name="description" content="Firma de abogados en Colombia. Asesoría jurídica integral a personas naturales y jurídicas, entidades públicas y privadas, y propiedades horizontales. Consultoría mensual, con áreas propias de contabilidad y de seguridad y salud en el trabajo. Primera reunión de diagnóstico sin costo.">
+<meta name="theme-color" content="#4F7A22">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://legalesgomezgarcia.com/">
+<meta property="og:url" content="https://legalesgomezgarcia.com/">
+<meta property="og:image" content="https://legalesgomezgarcia.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Legales Gómez García — Asesoría Jurídica y Consultoría Empresarial">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:site_name" content="Legales Gómez García">
+<meta property="og:title" content="Legales Gómez García — Abogados">
+<meta property="og:description" content="Abogados institucionales de personas naturales y jurídicas, entidades públicas y privadas, y propiedades horizontales. Asesoría preventiva permanente y defensa contenciosa. Agende su reunión de diagnóstico.">
+<script>document.documentElement.className+=" js";</script>
+<style>
+/* ============================================================
+   LEGALES GÓMEZ GARCÍA — Landing
+   Paleta derivada del logo de la firma (verde oliva jurídico)
+   ============================================================ */
+
+:root{
+  /* Neutros con sesgo verde: elegidos, no heredados */
+  --paper:      #F6F7F3;
+  --surface:    #FFFFFF;
+  --surface-2:  #F1F3EC;
+  --ink:        #14190F;
+  --ink-2:      #3E453A;
+  --muted:      #6E7568;
+  --line:       #DEE2D5;
+  --line-soft:  #E9ECE2;
+
+  --brand:      #4F7A22;
+  --brand-deep: #355514;
+  --brand-tint: #EDF2E4;
+  --on-brand:   #FFFFFF;
+
+  --shadow: 0 1px 2px rgba(20,25,15,.04), 0 8px 24px -12px rgba(20,25,15,.14);
+
+  --font-display: "Palatino Linotype","Book Antiqua","Iowan Old Style",Palatino,Georgia,"Times New Roman",serif;
+  --font-body: "Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+
+  --wrap: 1120px;
+  --rail: 168px;
+  --r: 4px;
+}
+
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:      #0D110A;
+    --surface:    #141A10;
+    --surface-2:  #1A2114;
+    --ink:        #E9ECE2;
+    --ink-2:      #BAC1AF;
+    --muted:      #8B9380;
+    --line:       #2A331F;
+    --line-soft:  #212819;
+
+    --brand:      #9BC85F;
+    --brand-deep: #C3E293;
+    --brand-tint: #1B240F;
+    --on-brand:   #0D110A;
+
+    --shadow: 0 1px 2px rgba(0,0,0,.4), 0 10px 30px -14px rgba(0,0,0,.7);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:      #0D110A;
+  --surface:    #141A10;
+  --surface-2:  #1A2114;
+  --ink:        #E9ECE2;
+  --ink-2:      #BAC1AF;
+  --muted:      #8B9380;
+  --line:       #2A331F;
+  --line-soft:  #212819;
+
+  --brand:      #9BC85F;
+  --brand-deep: #C3E293;
+  --brand-tint: #1B240F;
+  --on-brand:   #0D110A;
+
+  --shadow: 0 1px 2px rgba(0,0,0,.4), 0 10px 30px -14px rgba(0,0,0,.7);
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--font-body);
+  font-size:17px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;text-wrap:balance;margin:0}
+p{margin:0}
+a{color:inherit}
+
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:28px}
+@media (max-width:640px){.wrap{padding-inline:20px}}
+
+.label{
+  font-family:var(--font-body);
+  font-size:.7rem;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted);
+  font-weight:600;
+}
+
+.rule{height:1px;background:var(--line);border:0;margin:0}
+
+/* ---------- Marca ---------- */
+.mark{
+  width:38px;height:38px;flex:0 0 38px;
+  border-radius:var(--r);
+  background:#FFFFFF;
+  border:1px solid var(--line);
+  display:grid;place-items:center;
+  overflow:hidden;
+}
+.mark img{width:100%;height:100%;object-fit:contain;display:block}
+.mark.lg{width:64px;height:64px;flex-basis:64px}
+
+.wordmark{display:flex;align-items:center;gap:12px;text-decoration:none}
+.wordmark .name{
+  font-family:var(--font-display);
+  font-size:1.02rem;line-height:1.15;letter-spacing:.01em;
+}
+.wordmark .name b{display:block;font-weight:600}
+.wordmark .name span{
+  display:block;font-family:var(--font-body);
+  font-size:.63rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:600;
+  margin-top:2px;
+}
+
+/* ---------- Nav ---------- */
+.nav{
+  position:sticky;top:0;z-index:40;
+  background:var(--paper); /* fallback si no hay color-mix */
+  background:color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter:saturate(150%) blur(10px);
+  border-bottom:1px solid var(--line-soft);
+}
+.nav-in{display:flex;align-items:center;gap:24px;height:72px}
+.nav-links{display:flex;gap:26px;margin-left:auto;align-items:center}
+.nav-links a{
+  text-decoration:none;font-size:.86rem;color:var(--ink-2);
+  padding:6px 0;border-bottom:1px solid transparent;transition:color .18s,border-color .18s;
+}
+.nav-links a:hover{color:var(--ink);border-bottom-color:var(--brand)}
+@media (max-width:860px){.nav-links a.hide-sm{display:none}}
+@media (max-width:700px){.nav-links a.hide-xs{display:none}}
+@media (max-width:640px){.nav-in{gap:14px}.nav-links{gap:14px}}
+@media (max-width:560px){.wordmark .name{display:none}}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  font-family:var(--font-body);font-size:.9rem;font-weight:600;
+  padding:12px 20px;border-radius:var(--r);
+  border:1px solid transparent;cursor:pointer;text-decoration:none;
+  transition:background .18s,color .18s,border-color .18s,transform .12s;
+}
+.btn-primary{background:var(--brand);color:var(--on-brand)}
+.btn-primary:hover{background:var(--brand-deep);color:var(--on-brand)}
+.btn-ghost{border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn-sm{padding:9px 16px;font-size:.82rem}
+.btn:active{transform:translateY(1px)}
+:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:2px}
+
+/* ---------- Trayectoria ---------- */
+.stats{display:flex;flex-wrap:wrap;margin-top:38px;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{flex:1 1 150px;padding:22px 26px 22px 0}
+.stat b{display:block;font-family:var(--font-display);font-size:2.1rem;line-height:1;
+  color:var(--brand);font-weight:600;letter-spacing:-.02em}
+.stat span{display:block;margin-top:8px;font-size:.72rem;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--muted);font-weight:600}
+
+.clientes{margin-top:38px;display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(215px,1fr));
+  border-top:1px solid var(--line-soft);border-left:1px solid var(--line-soft)}
+.cliente{padding:17px 18px;min-height:82px;display:flex;flex-direction:column;
+  justify-content:center;gap:5px;
+  border-bottom:1px solid var(--line-soft);border-right:1px solid var(--line-soft);
+  transition:background .18s}
+.cliente:hover{background:var(--surface-2)}
+.cliente b{font-size:.9rem;font-weight:600;line-height:1.28;color:var(--ink)}
+.cliente span{font-size:.72rem;color:var(--muted);letter-spacing:.02em}
+@media (max-width:420px){.clientes{grid-template-columns:1fr}}
+
+.trayecto-notas{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:34px}
+@media (max-width:760px){.trayecto-notas{grid-template-columns:1fr;gap:26px}}
+.trayecto-notas h3{font-family:var(--font-display);font-size:1.06rem;font-weight:600;
+  margin:0 0 8px;letter-spacing:-.005em}
+.trayecto-notas p{margin:0;color:var(--ink-2);font-size:.94rem;line-height:1.66}
+/* ---------- Hero ---------- */
+.hero{padding:96px 0 84px}
+@media (max-width:760px){.hero{padding:64px 0 56px}}
+.hero .eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:26px}
+.hero .eyebrow::after{content:"";height:1px;flex:1;background:var(--line);max-width:220px}
+.hero h1{
+  font-size:clamp(2.35rem,5.4vw,4.05rem);
+  line-height:1.05;letter-spacing:-.02em;
+  max-width:17ch;
+}
+.hero .lead{
+  margin-top:26px;max-width:58ch;
+  font-size:1.09rem;color:var(--ink-2);
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}
+
+.next-dates{
+  margin-top:52px;padding-top:26px;border-top:1px solid var(--line);
+  display:flex;flex-wrap:wrap;align-items:center;gap:14px;
+}
+.next-dates .label{margin-right:4px}
+.chip{
+  font-family:var(--font-body);font-size:.85rem;
+  padding:8px 14px;border:1px solid var(--line);border-radius:999px;
+  background:var(--surface);color:var(--ink-2);cursor:pointer;
+  transition:border-color .18s,color .18s,background .18s;
+  font-variant-numeric:tabular-nums;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-tint)}
+
+/* ---------- Secciones con riel marginal ---------- */
+.section{padding:82px 0;border-top:1px solid var(--line)}
+@media (max-width:760px){.section{padding:56px 0}}
+.sec-grid{display:grid;grid-template-columns:var(--rail) 1fr;gap:44px;align-items:start}
+@media (max-width:860px){.sec-grid{grid-template-columns:1fr;gap:22px}}
+.sec-rail{position:sticky;top:104px}
+@media (max-width:860px){.sec-rail{position:static}}
+.sec-head h2{font-size:clamp(1.65rem,2.9vw,2.3rem);line-height:1.2;letter-spacing:-.015em;max-width:20ch}
+.sec-head p{margin-top:16px;color:var(--ink-2);max-width:62ch}
+
+/* ---------- Áreas ---------- */
+.areas{margin-top:44px;display:grid;grid-template-columns:repeat(2,1fr);gap:0 44px}
+@media (max-width:760px){.areas{grid-template-columns:1fr;gap:0}}
+.area{padding:24px 0;border-top:1px solid var(--line-soft)}
+.area:first-child,.areas>.area:nth-child(2){border-top:0}
+.area.wide{grid-column:1/-1}
+@media (max-width:760px){.areas>.area:nth-child(2){border-top:1px solid var(--line-soft)}}
+.area h3{font-size:1.13rem;letter-spacing:-.005em;display:flex;align-items:baseline;gap:10px}
+.area h3::before{
+  content:"";width:6px;height:6px;flex:0 0 6px;border-radius:50%;
+  background:var(--brand);transform:translateY(-3px);
+}
+.area p{margin-top:8px;font-size:.94rem;color:var(--muted);max-width:44ch}
+
+/* ---------- Proceso ---------- */
+.steps{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+@media (max-width:760px){.steps{grid-template-columns:1fr;gap:28px}}
+.step{padding-top:20px;border-top:2px solid var(--brand)}
+.step .n{
+  font-family:var(--font-display);font-size:.9rem;color:var(--brand);
+  font-variant-numeric:tabular-nums;letter-spacing:.06em;
+}
+.step h3{margin-top:8px;font-size:1.12rem}
+.step p{margin-top:10px;font-size:.94rem;color:var(--muted)}
+
+/* ---------- Firma ---------- */
+.firm-grid{margin-top:40px;display:grid;grid-template-columns:1.25fr .9fr;gap:52px;align-items:start}
+@media (max-width:860px){.firm-grid{grid-template-columns:1fr;gap:32px}}
+.firm-grid p + p{margin-top:16px}
+.firm-grid .body{color:var(--ink-2);max-width:60ch}
+.pull{
+  border-left:2px solid var(--brand);padding:4px 0 4px 22px;
+  font-family:var(--font-display);font-size:1.22rem;line-height:1.45;color:var(--ink);
+}
+.facts{margin-top:0;display:grid;gap:0}
+.fact{padding:16px 0;border-top:1px solid var(--line-soft)}
+.fact:first-child{border-top:0;padding-top:0}
+.fact dt{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.fact dd{margin:6px 0 0;font-family:var(--font-display);font-size:1.02rem}
+
+/* ---------- Agenda ---------- */
+.agenda{background:var(--surface-2);border-top:1px solid var(--line)}
+.booker{
+  margin-top:44px;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden;
+}
+.booker-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
+@media (max-width:900px){.booker-grid{grid-template-columns:1fr}}
+.pane{padding:30px}
+@media (max-width:640px){.pane{padding:22px}}
+.pane + .pane{border-left:1px solid var(--line)}
+@media (max-width:900px){.pane + .pane{border-left:0;border-top:1px solid var(--line)}}
+
+.cal-head{display:flex;align-items:center;gap:10px;margin-bottom:20px}
+.cal-month{
+  font-family:var(--font-display);font-size:1.12rem;flex:1;
+  text-transform:capitalize;letter-spacing:-.005em;
+}
+.nav-btn{
+  width:34px;height:34px;border:1px solid var(--line);background:var(--surface);
+  border-radius:var(--r);color:var(--ink-2);cursor:pointer;font-size:1rem;line-height:1;
+  display:grid;place-items:center;transition:border-color .18s,color .18s;
+}
+.nav-btn:hover:not(:disabled){border-color:var(--brand);color:var(--brand)}
+.nav-btn:disabled{opacity:.32;cursor:not-allowed}
+
+.dow{
+  display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-bottom:6px;
+}
+.dow span{
+  text-align:center;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--muted);font-weight:600;padding-bottom:6px;
+}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.day{
+  position:relative;aspect-ratio:1/1;min-height:40px;
+  border:1px solid transparent;background:transparent;border-radius:var(--r);
+  font-family:var(--font-body);font-size:.92rem;font-variant-numeric:tabular-nums;
+  color:var(--ink);cursor:pointer;
+  display:grid;place-items:center;
+  transition:background .15s,border-color .15s,color .15s;
+}
+.day.empty{cursor:default}
+.day.off{color:var(--muted);opacity:.4;cursor:not-allowed}
+.day.free::after{
+  content:"";position:absolute;bottom:7px;left:50%;transform:translateX(-50%);
+  width:4px;height:4px;border-radius:50%;background:var(--brand);
+}
+.day.free:hover{background:var(--brand-tint);border-color:var(--brand)}
+.day.sel{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
+.day.sel::after{background:var(--on-brand)}
+.day.today{border-color:var(--line)}
+
+.cal-legend{
+  margin-top:18px;padding-top:14px;border-top:1px solid var(--line-soft);
+  font-size:.78rem;color:var(--muted);display:flex;align-items:center;gap:8px;
+}
+.cal-legend i{width:5px;height:5px;border-radius:50%;background:var(--brand);display:inline-block}
+
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:8px;margin-top:14px}
+.slot{
+  padding:11px 6px;border:1px solid var(--line);background:var(--surface);
+  border-radius:var(--r);font-size:.87rem;font-variant-numeric:tabular-nums;
+  color:var(--ink-2);cursor:pointer;transition:border-color .15s,background .15s,color .15s;
+}
+.slot:hover{border-color:var(--brand);color:var(--brand)}
+.slot.sel{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+.slots-empty{margin-top:12px;font-size:.9rem;color:var(--muted)}
+
+.field{margin-top:16px}
+.field label{display:block;font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:7px}
+.field input,.field select,.field textarea{
+  width:100%;padding:11px 13px;font-family:var(--font-body);font-size:.95rem;
+  color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:var(--r);
+  transition:border-color .18s;
+}
+.field textarea{resize:vertical;min-height:84px;line-height:1.55}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--brand);outline:none}
+.field.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:520px){.field.two{grid-template-columns:1fr}}
+.field.two > div{min-width:0}
+
+.consent{display:flex;gap:11px;align-items:flex-start;margin-top:20px;font-size:.82rem;color:var(--muted);line-height:1.5}
+.consent input{margin:3px 0 0;accent-color:var(--brand);width:16px;height:16px;flex:0 0 16px}
+.consent a{color:var(--brand)}
+
+.summary{
+  margin-top:22px;padding:14px 16px;background:var(--brand-tint);
+  border-radius:var(--r);font-size:.9rem;color:var(--ink);
+  border:1px solid var(--line);
+  border-color:color-mix(in srgb, var(--brand) 28%, transparent);
+}
+.summary strong{font-family:var(--font-display);font-weight:600}
+.form-error{margin-top:14px;font-size:.85rem;color:#B3261E}
+:root[data-theme="dark"] .form-error{color:#F2B8B5}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .form-error{color:#F2B8B5}}
+.submit-row{margin-top:22px;display:flex;flex-direction:column;gap:10px}
+.submit-row .btn{width:100%;padding:14px 20px;font-size:.95rem}
+.submit-note{font-size:.78rem;color:var(--muted);text-align:center}
+
+/* ---------- Consultoría mensual ---------- */
+.retainer{
+  margin-top:36px;padding:26px 28px;background:var(--brand-tint);
+  border-radius:var(--r);border:1px solid var(--line);
+  border-color:color-mix(in srgb, var(--brand) 24%, transparent);
+}
+@media (max-width:640px){.retainer{padding:20px}}
+.retainer p{font-family:var(--font-display);font-size:1.1rem;line-height:1.5;max-width:60ch}
+.tracks{margin-top:38px;display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+@media (max-width:860px){.tracks{grid-template-columns:1fr;gap:26px}}
+.track{padding-top:18px;border-top:1px solid var(--line)}
+.track h3{font-size:1.06rem}
+.track ul{margin:14px 0 0;padding-left:17px;display:grid;gap:7px}
+.track li{font-size:.89rem;color:var(--muted);line-height:1.5}
+.track li::marker{color:var(--brand)}
+
+/* ---------- Equipo ---------- */
+.team{margin-top:38px;display:grid;grid-template-columns:repeat(2,1fr);gap:0 44px}
+@media (max-width:760px){.team{grid-template-columns:1fr}}
+.member{
+  padding:24px 0;border-top:1px solid var(--line-soft);
+  display:grid;grid-template-columns:116px 1fr;gap:0 20px;align-items:start;
+}
+@media (max-width:430px){.member{grid-template-columns:84px 1fr;gap:0 15px}}
+.team>.member:first-child,.team>.member:nth-child(2){border-top:0}
+@media (max-width:760px){.team>.member:nth-child(2){border-top:1px solid var(--line-soft)}}
+.member .foto{
+  width:100%;aspect-ratio:1/1;border-radius:var(--r);overflow:hidden;
+  border:1px solid var(--line);background:var(--surface-2);
+}
+.member .foto img{width:100%;height:100%;object-fit:cover;display:block}
+/* Perfiles sin retrato: iniciales, para que la cuadricula no quede coja */
+.member .iniciales{
+  display:grid;place-items:center;background:var(--brand-tint);
+  font-family:var(--font-display);font-size:1.75rem;color:var(--brand);letter-spacing:.02em;
+}
+.member .txt{min-width:0}
+.member .role{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--brand);font-weight:600}
+.member h3{margin-top:7px;font-size:1.08rem}
+.member p{margin-top:7px;font-size:.9rem;color:var(--muted);max-width:46ch}
+.member .meta{margin-top:9px;font-size:.78rem;color:var(--ink-2);font-variant-numeric:tabular-nums}
+
+/* ---------- Footer ---------- */
+.footer{border-top:1px solid var(--line);padding:64px 0 40px}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:44px}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr;gap:32px}}
+.foot-grid h4{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-family:var(--font-body);font-weight:600}
+.foot-list{margin-top:14px;display:grid;gap:9px;font-size:.92rem;color:var(--ink-2)}
+.foot-list a{text-decoration:none;transition:color .18s}
+.foot-list a:hover{color:var(--brand)}
+.foot-brand p{margin-top:18px;font-size:.92rem;color:var(--muted);max-width:34ch}
+.foot-bottom{
+  margin-top:48px;padding-top:22px;border-top:1px solid var(--line-soft);
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
+  font-size:.78rem;color:var(--muted);
+}
+
+/* ---------- Motion ---------- */
+/* El contenido solo se oculta si JS está activo; nunca queda invisible sin JS. */
+.js .reveal{opacity:0;transform:translateY(14px)}
+.js .reveal.in{opacity:1;transform:none;transition:opacity .6s ease,transform .6s ease}
+@media (prefers-reduced-motion: reduce){
+  .js .reveal,.js .reveal.in{opacity:1;transform:none;transition:none}
+  *{scroll-behavior:auto !important}
+}
+html{scroll-behavior:smooth}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "@id": "https://legalesgomezgarcia.com/#firma",
+  "name": "Legales Gómez García",
+  "alternateName": "Legales Gómez García Abogados",
+  "url": "https://legalesgomezgarcia.com/",
+  "logo": "https://legalesgomezgarcia.com/logo.png",
+  "image": "https://legalesgomezgarcia.com/og-image.png",
+  "description": "Firma de abogados con oficina en Pereira, Risaralda. Asesoría jurídica integral y consultoría empresarial permanente para personas naturales y jurídicas, entidades públicas y privadas y propiedades horizontales, con atención en toda Colombia.",
+  "slogan": "Abogados institucionales. Asesoría preventiva permanente y defensa contenciosa.",
+  "telephone": "+57 312 867 5978",
+  "email": "legales.gomez@gmail.com",
+  "contactPoint": [
+    { "@type": "ContactPoint", "telephone": "+57 312 867 5978", "contactType": "customer service", "areaServed": "CO", "availableLanguage": "es" },
+    { "@type": "ContactPoint", "telephone": "+57 316 340 6591", "contactType": "customer service", "areaServed": "CO", "availableLanguage": "es" }
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Avenida 30 de Agosto No. 39-83, Oficina 303",
+    "addressLocality": "Pereira",
+    "addressRegion": "Risaralda",
+    "addressCountry": "CO"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "08:00",
+      "closes": "12:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "14:00",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": { "@type": "Country", "name": "Colombia" },
+  "availableLanguage": { "@type": "Language", "name": "Español", "alternateName": "es" },
+  "knowsAbout": [
+    "Derecho laboral y seguridad social",
+    "Derecho corporativo y empresarial",
+    "Derecho comercial",
+    "Derecho tributario",
+    "Derecho administrativo y contratación estatal",
+    "Derecho civil y responsabilidad",
+    "Propiedad intelectual y marcas",
+    "Propiedad horizontal (Ley 675 de 2001)",
+    "Derecho penal empresarial",
+    "Derecho procesal y litigios",
+    "Compliance y cumplimiento normativo (SAGRILAFT, PTEE)"
+  ],
+  "makesOffer": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "COP",
+    "itemOffered": {
+      "@type": "Service",
+      "name": "Reunión de diagnóstico jurídico",
+      "description": "Primera reunión de 30 minutos, sin costo, para revisar la situación jurídica de la persona, la empresa o la copropiedad y definir un plan de trabajo."
+    }
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Áreas de práctica",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Laboral, riesgos y seguridad social", "description": "Contratos por cargo, reglamento interno de trabajo, procesos disciplinarios, liquidaciones, auditorías de seguridad social y SST, conciliaciones y litigio laboral." } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Corporativo y empresarial", "description": "Constitución de sociedades y estatutos, acuerdos internos, protocolos de gobierno, asistencia en asambleas y contratos vinculantes con terceros." } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Derecho comercial", "description": "Contratación mercantil, cláusulas de nivel de servicio y responsabilidad, protección de datos personales (Ley 1581 de 2012) y estatuto del consumidor (Ley 1480 de 2011)." } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Derecho tributario", "description": "Diagnóstico fiscal, rentas por arrendamiento, retenciones, IVA y tributos locales; optimización dentro del marco legal y defensa frente a requerimientos y sanciones." } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Administrativo y público", "description": "Relación con autoridades y entes reguladores, permisos y licencias, inspecciones, contratación estatal y defensa en procedimientos administrativos y sancionatorios." } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Civil y derecho de daños", "description": "Contratos de arrendamiento, responsabilidad civil contractual y extracontractual, cobro prejurídico y jurídico y reclamación de perjuicios." } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Propiedad intelectual", "description": "Registro y defensa de marcas y signos distintivos ante la Superintendencia de Industria y Comercio, licenciamiento y acuerdos de confidencialidad." } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Propiedad horizontal", "description": "Reglamentos de copropiedad, convivencia, asistencia en asambleas, resolución de conflictos y recuperación de espacios comunes bajo la Ley 675 de 2001." } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Penal empresarial", "description": "Prevención de riesgos penales de la operación, protocolos de cumplimiento y representación de la organización y sus directivos en investigaciones y procesos." } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Procesal y litigios", "description": "Representación como demandante o demandado en todas las instancias, toma de poder en procesos en curso y estrategia probatoria." } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Compliance y cumplimiento normativo", "description": "Programa de transparencia y ética empresarial (PTEE), SAGRILAFT, matriz de riesgos, código de ética, debida diligencia de contrapartes, canal de denuncias, conflictos de interés y protección de datos personales, con auditoría periódica." } }
+    ]
+  },
+  "founder": [
+    { "@type": "Person", "name": "Juan José Gómez", "jobTitle": "Director y abogado" },
+    { "@type": "Person", "name": "Manuela García Cobo", "jobTitle": "Cofundadora y abogada" }
+  ],
+  "employee": [
+    { "@type": "Person", "name": "Juan José Gómez", "jobTitle": "Director y abogado", "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad Libre" } },
+    { "@type": "Person", "name": "Manuela García Cobo", "jobTitle": "Cofundadora y abogada", "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad Libre" } },
+    { "@type": "Person", "name": "Steban Gallego", "jobTitle": "Socio y director jurídico", "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad Libre" } },
+    { "@type": "Person", "name": "Manuela González Gallego", "jobTitle": "Socia y abogada", "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad Libre" } },
+    { "@type": "Person", "name": "Jaider Patiño López", "jobTitle": "Socio y abogado", "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad Libre" } },
+    { "@type": "Person", "name": "Aura Cristina Cobo", "jobTitle": "Profesional en seguridad y salud en el trabajo", "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad del Quindío" } },
+    { "@type": "Person", "name": "Diana Marcela Hernández", "jobTitle": "Auxiliar contable" }
+  ]
+}
+</script>
+
+<!-- Google tag (gtag.js) — Google Ads -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18399705653"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18399705653');
+</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="wordmark" href="#top">
+      <span class="mark"><img src="logo.png" width="256" height="253" alt="Escudo de Legales Gómez García"></span>
+      <span class="name"><b>Legales Gómez García</b><span>Abogados</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#areas" class="hide-xs">Áreas</a>
+      <a href="#consultoria" class="hide-sm">Consultoría</a>
+      <a href="#firma" class="hide-sm">La firma</a>
+      <a href="#trayectoria" class="hide-sm">Trayectoria</a>
+      <a href="#equipo" class="hide-sm">Equipo</a>
+      <a class="btn btn-ghost btn-sm" href="tel:+573128675978">Llamar</a>
+      <a class="btn btn-primary btn-sm" href="#agenda">Agendar reunión</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow label">Firma jurídica · Colombia</div>
+      <h1>Identificamos los riesgos antes de que se conviertan en conflictos.</h1>
+      <p class="lead">
+        Somos los abogados institucionales de personas naturales y jurídicas, entidades públicas y privadas,
+        y propiedades horizontales. Asesoría preventiva permanente, defensa contenciosa cuando hace falta,
+        y áreas propias de contabilidad y de seguridad y salud en el trabajo bajo el mismo techo.
+        Todo empieza igual: una reunión de diagnóstico de 30 minutos, sin costo, para saber qué hay que
+        ordenar y qué cuesta hacerlo.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#agenda">Agendar diagnóstico sin costo</a>
+        <a class="btn btn-ghost" href="#areas">Ver áreas de práctica</a>
+      </div>
+
+      <div class="next-dates">
+        <span class="label">Próximas fechas disponibles</span>
+        <div id="nextDates" style="display:flex;flex-wrap:wrap;gap:10px"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ÁREAS ============ -->
+  <section class="section" id="areas">
+    <div class="wrap sec-grid">
+      <div class="sec-rail"><span class="label">01 · Práctica</span></div>
+      <div class="sec-body reveal">
+        <div class="sec-head">
+          <h2>Áreas de práctica</h2>
+          <p>Once áreas que cubren el giro ordinario de una empresa, una entidad o una copropiedad, cada una a
+             cargo de un abogado responsable dentro de la firma. No derivamos su asunto a terceros.</p>
+        </div>
+        <div class="areas">
+          <article class="area">
+            <h3>Laboral, riesgos y seguridad social</h3>
+            <p>Contratos por cargo, jornadas y turnos nocturnos, reglamento interno, procesos disciplinarios, liquidaciones, auditorías de seguridad social y SST, y representación en conciliaciones y litigio laboral.</p>
+          </article>
+          <article class="area">
+            <h3>Corporativo y empresarial</h3>
+            <p>Constitución de sociedades y estatutos, acuerdos internos, protocolos de gobierno, asistencia en asambleas y contratos vinculantes con terceros.</p>
+          </article>
+          <article class="area">
+            <h3>Derecho comercial</h3>
+            <p>Contratación mercantil con proveedores y operadores, cláusulas de nivel de servicio y régimen de responsabilidad, protección de datos personales (Ley 1581 de 2012) y estatuto del consumidor (Ley 1480 de 2011).</p>
+          </article>
+          <article class="area">
+            <h3>Derecho tributario</h3>
+            <p>Diagnóstico fiscal de la operación, rentas por arrendamiento, retenciones, IVA y tributos locales; estructuras de optimización dentro del marco legal y defensa frente a requerimientos y sanciones.</p>
+          </article>
+          <article class="area">
+            <h3>Administrativo y público</h3>
+            <p>Relación con autoridades y entes reguladores, permisos y licencias, respuesta a inspecciones, contratación estatal y defensa en procedimientos administrativos y sancionatorios.</p>
+          </article>
+          <article class="area">
+            <h3>Civil y derecho de daños</h3>
+            <p>Contratos de arrendamiento y documentación asociada, responsabilidad civil contractual y extracontractual, cobro prejurídico y jurídico, y reclamación de perjuicios.</p>
+          </article>
+          <article class="area">
+            <h3>Propiedad intelectual</h3>
+            <p>Registro y defensa de marcas y signos distintivos ante la Superintendencia de Industria y Comercio, licenciamiento, acuerdos de confidencialidad y defensa frente a usurpación de marca.</p>
+          </article>
+          <article class="area">
+            <h3>Propiedad horizontal</h3>
+            <p>Reglamentos de copropiedad, cláusulas de convivencia, asistencia en asambleas mensuales, protocolos de resolución de conflictos y recuperación de espacios comunes.</p>
+          </article>
+          <article class="area">
+            <h3>Penal empresarial</h3>
+            <p>Prevención de riesgos penales de la operación, protocolos de cumplimiento y respuesta inmediata, y representación de la organización y sus directivos en investigaciones y procesos.</p>
+          </article>
+          <article class="area">
+            <h3>Procesal y litigios</h3>
+            <p>Representación como demandante o demandado en todas las instancias, toma de poder en procesos en curso para garantizar una transición ordenada, y estrategia probatoria.</p>
+          </article>
+          <article class="area wide">
+            <h3>Compliance y cumplimiento normativo</h3>
+            <p>Diseñamos e implementamos el sistema de cumplimiento de la organización, no solo el documento que lo describe: programa de transparencia y ética empresarial (PTEE) y SAGRILAFT cuando la Superintendencia de Sociedades los exige, matriz de riesgos por proceso, código de ética, debida diligencia de clientes, proveedores y contrapartes, canal de denuncias y su protocolo de investigación, política de conflictos de interés, y el programa de protección de datos personales con su capacitación al personal. Incluye la auditoría periódica que verifica que lo implementado se esté cumpliendo, y la respuesta ante requerimientos de las superintendencias.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONSULTORÍA ============ -->
+  <section class="section" id="consultoria">
+    <div class="wrap sec-grid">
+      <div class="sec-rail"><span class="label">02 · Servicio</span></div>
+      <div class="sec-body reveal">
+        <div class="sec-head">
+          <h2>Consultoría mensual</h2>
+          <p>Nuestro modelo principal de trabajo con empresas y copropiedades.</p>
+        </div>
+
+        <div class="retainer">
+          <p>Un valor fijo al mes y asesoría sin límite de consultas. En vez de cotizar asunto por asunto,
+             la firma se integra a la operación: revisa lo que va saliendo, levanta las alertas a tiempo y
+             responde por lo que ya está andando.</p>
+        </div>
+
+        <div class="tracks">
+          <div class="track">
+            <h3>Laboral y gestión humana</h3>
+            <ul>
+              <li>Contratos por cargo: término fijo, indefinido, obra o labor</li>
+              <li>Reglamento interno de trabajo al día</li>
+              <li>Proceso disciplinario completo: citación, descargos, sanción y notificación</li>
+              <li>Terminaciones, periodo de prueba y contratos transaccionales con paz y salvo</li>
+              <li>Actas de liquidación de prestaciones sociales</li>
+              <li>Seguimiento de incapacidades, invalidez y accidentes</li>
+              <li>Seguridad social: vinculación, cotización y aportes</li>
+            </ul>
+          </div>
+          <div class="track">
+            <h3>Civil y comercial</h3>
+            <ul>
+              <li>Constitución de sociedades y estatutos</li>
+              <li>Decisiones societarias y asistencia en asambleas</li>
+              <li>Registro marcario ante la Superintendencia de Industria y Comercio</li>
+              <li>Acuerdos de confidencialidad sobre procedimientos, tecnologías y creaciones propias</li>
+              <li>Arrendamiento de establecimientos de comercio</li>
+              <li>Políticas de tratamiento de datos, protección al consumidor, devoluciones y garantías</li>
+              <li>Contratos de prestación de servicios</li>
+            </ul>
+          </div>
+          <div class="track">
+            <h3>Contable y SST</h3>
+            <ul>
+              <li>Registro y control de la información contable</li>
+              <li>Reportes financieros y obligaciones tributarias</li>
+              <li>Diseño del sistema de gestión de seguridad y salud en el trabajo</li>
+              <li>Auditoría interna bajo ISO 45001 y Decreto 1072 de 2015</li>
+              <li>Planes de prevención de riesgos laborales</li>
+              <li>Auditorías de cumplimiento en seguridad social</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESO ============ -->
+  <section class="section" id="proceso">
+    <div class="wrap sec-grid">
+      <div class="sec-rail"><span class="label">03 · Método</span></div>
+      <div class="sec-body reveal">
+        <div class="sec-head">
+          <h2>Cómo trabajamos</h2>
+          <p>Tres etapas, en este orden. Usted sabe desde el primer día qué se va a hacer, en cuánto tiempo y cuánto vale.</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="n">Etapa 01</div>
+            <h3>Diagnóstico</h3>
+            <p>Reunión inicial de 30 minutos, sin costo. Revisamos documentos, delimitamos el problema y le decimos con franqueza si hay caso o si el camino es otro.</p>
+          </div>
+          <div class="step">
+            <div class="n">Etapa 02</div>
+            <h3>Ruta jurídica</h3>
+            <p>Propuesta escrita: estrategia, actuaciones concretas, tiempos estimados, riesgos y honorarios cerrados. Nada empieza sin su aprobación.</p>
+          </div>
+          <div class="step">
+            <div class="n">Etapa 03</div>
+            <h3>Ejecución y seguimiento</h3>
+            <p>Adelantamos las actuaciones y reportamos avances en lenguaje entendible. Un solo interlocutor responsable de su asunto de principio a fin.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FIRMA ============ -->
+  <section class="section" id="firma">
+    <div class="wrap sec-grid">
+      <div class="sec-rail"><span class="label">04 · La firma</span></div>
+      <div class="sec-body reveal">
+        <div class="sec-head">
+          <h2>Abogados institucionales, no proveedores ocasionales</h2>
+        </div>
+        <div class="firm-grid">
+          <div class="body">
+            <p class="pull">El objetivo no es ganarle pleitos a su organización. Es que su organización no tenga que darlos.</p>
+            <p style="margin-top:26px">
+              Legales Gómez García presta asesoría y representación jurídica integral a personas naturales y
+              jurídicas, entidades públicas y privadas, y propiedades horizontales, actuando como aliado
+              permanente de sus equipos directivos. No nos limitamos a atender asuntos puntuales: buscamos
+              consolidar un orden jurídico que respalde la administración y garantice la continuidad operativa.
+            </p>
+            <p>
+              Nuestro acompañamiento traduce la incertidumbre normativa en protocolos claros y aplicables —desde
+              la estandarización de contratos y políticas internas hasta programas de cumplimiento y control
+              operativo—. La idea es identificar y mitigar riesgos antes de que se conviertan en conflictos,
+              reduciendo la exposición a sanciones, reclamaciones y costos legales.
+            </p>
+            <p>
+              Cuando la controversia igual aparece, asumimos la defensa técnica en todas las instancias judiciales
+              y administrativas, y tomamos el poder de procesos en curso cuando hace falta garantizar una
+              transición ordenada y una línea de defensa coherente.
+            </p>
+            <p>
+              A la asesoría jurídica sumamos dos dependencias propias: <strong>contabilidad</strong> y
+              <strong>seguridad y salud en el trabajo</strong>. Es la diferencia entre recibir un concepto
+              jurídico y recibir el problema resuelto de extremo a extremo.
+            </p>
+          </div>
+          <dl class="facts">
+            <div class="fact">
+              <dt>Primera reunión</dt>
+              <dd>Diagnóstico de 30 minutos, sin costo</dd>
+            </div>
+            <div class="fact">
+              <dt>Equipo jurídico</dt>
+              <dd>Cinco abogados y dos auxiliares jurídicos</dd>
+            </div>
+            <div class="fact">
+              <dt>Dependencias propias</dt>
+              <dd>Contable · Seguridad y salud en el trabajo</dd>
+            </div>
+            <div class="fact">
+              <dt>Modelo de servicio</dt>
+              <dd>Consultoría mensual o asunto puntual</dd>
+            </div>
+            <div class="fact">
+              <dt>Honorarios</dt>
+              <dd>Cotización escrita previa, sin sorpresas</dd>
+            </div>
+            <div class="fact">
+              <dt>Cobertura</dt>
+              <dd>Todo el territorio nacional</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ TRAYECTORIA ============ -->
+  <section class="section" id="trayectoria">
+    <div class="wrap sec-grid">
+      <div class="sec-rail"><span class="label">05 · Trayectoria</span></div>
+      <div class="sec-body reveal">
+        <div class="sec-head">
+          <h2>El camino recorrido</h2>
+          <p>No empezamos con usted. La firma acompaña de forma permanente a organizaciones de
+             sectores muy distintos, y esa variedad es deliberada: un régimen disciplinario bien
+             construido para una cadena de droguerías enseña algo que después sirve en una
+             constructora.</p>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><b>23</b><span>Organizaciones acompañadas</span></div>
+          <div class="stat"><b>11</b><span>Áreas de práctica propias</span></div>
+          <div class="stat"><b>7</b><span>Profesionales en la firma</span></div>
+        </div>
+
+        <div class="clientes">
+          <div class="cliente"><b>Gas de Pereira</b><span>Distribución de gas</span></div>
+          <div class="cliente"><b>Celmar Constructora</b><span>Construcción</span></div>
+          <div class="cliente"><b>Ryno Ingeniería S.A.S.</b><span>Ingeniería</span></div>
+          <div class="cliente"><b>El Parisino</b><span>Repostería y pastelería</span></div>
+          <div class="cliente"><b>Pacho Drogas</b><span>Cadena de droguerías</span></div>
+          <div class="cliente"><b>Droguerías Familiares</b><span>Cadena de droguerías</span></div>
+          <div class="cliente"><b>Pare Publicidad</b><span>Publicidad exterior visual</span></div>
+          <div class="cliente"><b>Prime Contact Group</b><span>Contact center y BPO</span></div>
+          <div class="cliente"><b>Babel Inmobiliaria</b><span>Inmobiliario</span></div>
+          <div class="cliente"><b>Inversiones CT S.A.S.</b><span>Inversiones e inmuebles</span></div>
+          <div class="cliente"><b>La Viña</b><span>Restaurantes y hospitalidad</span></div>
+          <div class="cliente"><b>Sanducheo</b><span>Restaurantes y comida rápida</span></div>
+          <div class="cliente"><b>Mundo Marroquinería</b><span>Manufactura</span></div>
+          <div class="cliente"><b>Piel de Ángel Jeans</b><span>Confección</span></div>
+          <div class="cliente"><b>Comercializadora OM</b><span>Comercialización</span></div>
+          <div class="cliente"><b>Frutos de San Luis</b><span>Comercialización de frutas</span></div>
+          <div class="cliente"><b>Stevan Films</b><span>Producción audiovisual</span></div>
+          <div class="cliente"><b>Paola Ospina Peluquería</b><span>Servicios personales</span></div>
+          <div class="cliente"><b>Delfos</b><span>Servicios empresariales</span></div>
+          <div class="cliente"><b>Casia</b><span>Reorganización societaria</span></div>
+          <div class="cliente"><b>Conjunto Residencial La Parcela P.H.</b><span>Propiedad horizontal</span></div>
+          <div class="cliente"><b>Club Residencial El Nogal</b><span>Propiedad horizontal</span></div>
+          <div class="cliente"><b>Senderos de San Silvestre</b><span>Propiedad horizontal</span></div>
+        </div>
+
+        <div class="trayecto-notas">
+          <article>
+            <h3>En propiedad horizontal, desde adentro</h3>
+            <p>Acompañamos a tres copropiedades. En el Conjunto Residencial La Parcela P.H. la firma
+               no solo asesora: ejerce la administración y la representación legal. Manual de
+               convivencia, convocatorias y actas de asamblea y de consejo, contratación de vigilancia
+               y proveedores, cobro de cuotas de administración e inscripción del administrador ante
+               la Alcaldía. Conocemos la Ley 675 de 2001 desde la silla del administrador, no solo
+               desde la del abogado externo.</p>
+          </article>
+          <article>
+            <h3>Lo que más hemos construido</h3>
+            <p>El grueso del trabajo es laboral del lado del empleador: contratos por cargo,
+               reglamentos internos, cadenas disciplinarias completas, actas de terminación,
+               contratos transaccionales y liquidaciones. Le sigue el frente contractual —
+               arrendamiento, suministro, mandato, obra y representación comercial — y el tributario
+               municipal, donde hemos representado a clientes ante secretarías de hacienda municipales.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EQUIPO ============ -->
+  <section class="section" id="equipo">
+    <div class="wrap sec-grid">
+      <div class="sec-rail"><span class="label">06 · Equipo</span></div>
+      <div class="sec-body reveal">
+        <div class="sec-head">
+          <h2>Quién va a atender su asunto</h2>
+          <p>Cada área tiene un abogado responsable con nombre propio. Usted sabe desde el principio con quién habla.</p>
+        </div>
+        <div class="team">
+          <article class="member">
+            <div class="foto"><img src="equipo-juan-jose-gomez.jpg" alt="Retrato de Juan José Gómez" width="520" height="520" loading="lazy"></div>
+            <div class="txt">
+              <div class="role">Director y abogado</div>
+              <h3>Juan José Gómez</h3>
+              <p>Derecho laboral, administrativo y corporativo. Asesoría preventiva y representación
+                 contenciosa a empresas y organizaciones.</p>
+              <div class="meta">Universidad Libre · Conciliador en derecho · Más de 4 años de ejercicio</div>
+            </div>
+          </article>
+          <article class="member">
+            <div class="foto"><img src="equipo-manuela-garcia.jpg" alt="Retrato de Manuela García Cobo" width="400" height="400" loading="lazy"></div>
+            <div class="txt">
+              <div class="role">Cofundadora y abogada</div>
+              <h3>Manuela García Cobo</h3>
+              <p>Especialista en derecho tributario, con dependencia en penal y corporativo. Asesoría preventiva
+                 y representación a empresas y personas naturales.</p>
+              <div class="meta">Universidad Libre · Más de 3 años de ejercicio</div>
+            </div>
+          </article>
+          <article class="member">
+            <div class="foto"><img src="equipo-steban-gallego.jpg" alt="Retrato de Steban Gallego" width="410" height="410" loading="lazy"></div>
+            <div class="txt">
+              <div class="role">Socio y director jurídico</div>
+              <h3>Steban Gallego</h3>
+              <p>Lidera el área de derecho procesal y probatorio. Enfocado en la investigación y en la
+                 construcción de la estrategia de cada proceso.</p>
+              <div class="meta">Universidad Libre · 3 años de ejercicio</div>
+            </div>
+          </article>
+          <article class="member">
+            <div class="foto"><img src="equipo-manuela-gonzalez.jpg" alt="Retrato de Manuela González Gallego" width="410" height="410" loading="lazy"></div>
+            <div class="txt">
+              <div class="role">Socia y abogada</div>
+              <h3>Manuela González Gallego</h3>
+              <p>Lidera el área de derecho de daños: responsabilidad civil contractual y extracontractual,
+                 y derecho comercial.</p>
+              <div class="meta">Universidad Libre · 4 años de ejercicio</div>
+            </div>
+          </article>
+          <article class="member">
+            <div class="foto"><img src="equipo-jaider-patino.jpg" alt="Retrato de Jaider Patiño López" width="520" height="520" loading="lazy"></div>
+            <div class="txt">
+              <div class="role">Socio y abogado</div>
+              <h3>Jaider Patiño López</h3>
+              <p>Derecho de daños y responsabilidad civil, con especialidad en seguridad social y experiencia
+                 en el manejo de propiedad horizontal.</p>
+              <div class="meta">Universidad Libre · 3 años de ejercicio</div>
+            </div>
+          </article>
+          <article class="member">
+            <div class="foto iniciales" aria-hidden="true">AC</div>
+            <div class="txt">
+              <div class="role">Profesional en seguridad y salud en el trabajo</div>
+              <h3>Aura Cristina Cobo</h3>
+              <p>Diseño del sistema de gestión de SST y auditoría interna bajo los lineamientos de la
+                 ISO 45001 y el Decreto 1072 de 2015.</p>
+              <div class="meta">Universidad del Quindío · Auditoría interna certificada por Bureau Veritas</div>
+            </div>
+          </article>
+          <article class="member">
+            <div class="foto iniciales" aria-hidden="true">DH</div>
+            <div class="txt">
+              <div class="role">Auxiliar contable</div>
+              <h3>Diana Marcela Hernández</h3>
+              <p>Registro y control de la información contable, y soporte en la preparación de reportes
+                 financieros y obligaciones tributarias.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AGENDA ============ -->
+  <section class="section agenda" id="agenda">
+    <div class="wrap sec-grid">
+      <div class="sec-rail"><span class="label">07 · Agenda</span></div>
+      <div class="sec-body reveal">
+        <div class="sec-head">
+          <h2>Agende su reunión de diagnóstico</h2>
+          <p>Treinta minutos, sin costo y sin compromiso. Elija fecha y hora en la agenda; al confirmar,
+             recibimos su solicitud por WhatsApp y le respondemos con la confirmación definitiva dentro
+             del mismo día hábil.</p>
+        </div>
+
+        <div class="booker">
+          <div class="booker-grid">
+
+            <!-- Panel izquierdo: calendario -->
+            <div class="pane">
+              <div class="cal-head">
+                <div class="cal-month" id="calMonth">—</div>
+                <button class="nav-btn" id="prevM" type="button" aria-label="Mes anterior">&#8249;</button>
+                <button class="nav-btn" id="nextM" type="button" aria-label="Mes siguiente">&#8250;</button>
+              </div>
+              <div class="dow">
+                <span>Lu</span><span>Ma</span><span>Mi</span><span>Ju</span><span>Vi</span><span>Sá</span><span>Do</span>
+              </div>
+              <div class="days" id="days"></div>
+              <div class="cal-legend"><i></i> Días con agenda disponible. No se atiende sábados, domingos ni festivos.</div>
+
+              <div style="margin-top:24px">
+                <span class="label">Horarios</span>
+                <div class="slots" id="slots"></div>
+                <p class="slots-empty" id="slotsEmpty">Seleccione primero una fecha en el calendario.</p>
+              </div>
+            </div>
+
+            <!-- Panel derecho: formulario -->
+            <div class="pane">
+              <span class="label">Sus datos</span>
+              <form id="bookForm" novalidate>
+                <div class="field">
+                  <label for="f-nombre">Nombre completo</label>
+                  <input id="f-nombre" name="nombre" type="text" autocomplete="name" placeholder="Nombre y apellidos">
+                </div>
+                <div class="field two">
+                  <div>
+                    <label for="f-tel">Teléfono / WhatsApp</label>
+                    <input id="f-tel" name="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="300 000 0000">
+                  </div>
+                  <div>
+                    <label for="f-mail">Correo electrónico</label>
+                    <input id="f-mail" name="correo" type="email" autocomplete="email" placeholder="nombre@correo.com">
+                  </div>
+                </div>
+                <div class="field two">
+                  <div>
+                    <label for="f-area">Asunto</label>
+                    <select id="f-area" name="area">
+                      <option value="">Seleccione un área</option>
+                      <option>Consultoría mensual para mi empresa</option>
+                      <option>Laboral, riesgos y seguridad social</option>
+                      <option>Corporativo y empresarial</option>
+                      <option>Derecho comercial</option>
+                      <option>Derecho tributario</option>
+                      <option>Administrativo y público</option>
+                      <option>Civil y derecho de daños</option>
+                      <option>Propiedad intelectual</option>
+                      <option>Propiedad horizontal</option>
+                      <option>Penal empresarial</option>
+                      <option>Procesal y litigios</option>
+                      <option>Compliance y cumplimiento normativo</option>
+                      <option>Otro / no estoy seguro</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="f-mod">Modalidad</label>
+                    <select id="f-mod" name="modalidad">
+                      <option>Videollamada</option>
+                      <option>Presencial en oficina</option>
+                      <option>Telefónica</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="f-msg">Describa brevemente el caso</label>
+                  <textarea id="f-msg" name="mensaje" placeholder="Qué ocurrió, desde cuándo y qué necesita resolver."></textarea>
+                </div>
+
+                <div class="summary" id="summary" hidden></div>
+
+                <label class="consent" for="f-ok">
+                  <input id="f-ok" type="checkbox">
+                  <span>Autorizo el tratamiento de mis datos personales conforme a la Ley 1581 de 2012, con la
+                  única finalidad de atender esta solicitud de reunión, según la <a href="privacidad.html" target="_blank" rel="noopener">política de tratamiento de datos</a>.</span>
+                </label>
+
+                <p class="form-error" id="formError" hidden></p>
+
+                <div class="submit-row">
+                  <button class="btn btn-primary" type="submit">Confirmar y enviar por WhatsApp</button>
+                  <span class="submit-note">La reunión queda en firme cuando la firma confirma la hora.</span>
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="wordmark" href="#top">
+          <span class="mark lg"><img src="logo.png" width="256" height="253" alt="Escudo de Legales Gómez García"></span>
+          <span class="name"><b>Legales Gómez García</b><span>Abogados</span></span>
+        </a>
+        <p>Asesoría jurídica y consultoría empresarial para personas naturales y jurídicas, entidades
+           públicas y privadas, y propiedades horizontales en Colombia.</p>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <div class="foot-list">
+          <a href="mailto:legales.gomez@gmail.com">legales.gomez@gmail.com</a>
+          <a id="footWa" href="#">WhatsApp · 312 867 5978</a>
+          <a href="tel:+573128675978">Llamar · 312 867 5978</a>
+          <a href="tel:+573163406591">Llamar · 316 340 6591</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+30+de+Agosto+39-83+Pereira" target="_blank" rel="noopener">Av. 30 de Agosto #39-83, Of. 303 · Pereira</a>
+          <a href="#agenda">Atención en toda Colombia</a>
+        </div>
+      </div>
+      <div>
+        <h4>Atención</h4>
+        <div class="foot-list">
+          <span>Lunes a viernes</span>
+          <span>8:00 a. m. – 12:00 m.</span>
+          <span>2:00 p. m. – 5:00 p. m.</span>
+          <a href="#agenda">Agendar reunión</a>
+          <a href="privacidad.html">Política de datos</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> Legales Gómez García. Todos los derechos reservados.</span>
+      <span>La información de este sitio es de carácter general y no constituye asesoría jurídica particular.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   CONFIGURACIÓN — EDITAR ESTAS LÍNEAS
+   ============================================================ */
+const CONFIG = {
+  // Número de WhatsApp de la firma, formato internacional SIN "+" ni espacios.
+  // Colombia: 57 + celular
+  whatsapp: "573128675978",
+
+  // Horarios ofrecidos (formato 24h). Se muestran en 12h automáticamente.
+  horarios: ["08:00","09:00","10:00","11:00","14:00","15:00","16:00"],
+
+  // Días hábiles de atención (1 = lunes ... 5 = viernes)
+  diasHabiles: [1,2,3,4,5],
+
+  // Anticipación mínima para agendar, en días hábiles.
+  anticipacionDias: 1
+};
+/* ========================================================== */
+
+/* ============================================================
+   GOOGLE ADS — MEDICIÓN DE CONVERSIONES
+   Google Ads entrega, por cada conversión, un fragmento así:
+       gtag('event','conversion',{'send_to':'AW-18399705653/AbC-D_efGh12345'});
+   Copie SOLO lo que va después de la barra y péguelo abajo.
+   Mientras estén vacías, la página igual reporta los eventos
+   propios (contacto_whatsapp / agenda_reunion) a la etiqueta.
+   ============================================================ */
+const ADS = {
+  id: "AW-18399705653",
+  etiquetaContacto: "",   // conversión "WhatsApp — contacto"
+  etiquetaAgenda:   "",   // conversión "Agenda — reunión"
+  etiquetaLlamada:  ""    // conversión "Llamada telefónica"
+};
+
+function conversion(etiqueta, evento){
+  if (typeof gtag !== "function") return;
+  gtag('event', evento, { transport_type: 'beacon' });
+  if (etiqueta) gtag('event', 'conversion',
+    { send_to: ADS.id + "/" + etiqueta, transport_type: 'beacon' });
+}
+/* ========================================================== */
+
+const MESES = ["enero","febrero","marzo","abril","mayo","junio","julio",
+               "agosto","septiembre","octubre","noviembre","diciembre"];
+const DIAS  = ["domingo","lunes","martes","miércoles","jueves","viernes","sábado"];
+
+/* ---- Festivos colombianos: Pascua + Ley Emiliani (traslado a lunes) ---- */
+function pascua(y){
+  const a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,
+        f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),
+        h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,
+        l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),
+        mes=Math.floor((h+l-7*m+114)/31),dia=((h+l-7*m+114)%31)+1;
+  return new Date(y,mes-1,dia);
+}
+function masDias(fecha,n){const d=new Date(fecha);d.setDate(d.getDate()+n);return d;}
+function aLunes(fecha){ // Ley Emiliani: se traslada al lunes siguiente
+  const d=new Date(fecha),dow=d.getDay();
+  if(dow===1) return d;
+  d.setDate(d.getDate()+((8-dow)%7));
+  return d;
+}
+const cacheFestivos={};
+function festivos(y){
+  if(cacheFestivos[y]) return cacheFestivos[y];
+  const p=pascua(y), set=new Set();
+  const add=d=>set.add(`${d.getFullYear()}-${d.getMonth()}-${d.getDate()}`);
+  // Fechas fijas
+  [[0,1],[4,1],[6,20],[7,7],[11,8],[11,25]].forEach(([m,d])=>add(new Date(y,m,d)));
+  // Trasladables a lunes
+  [[0,6],[2,19],[5,29],[7,15],[9,12],[10,1],[10,11]]
+    .forEach(([m,d])=>add(aLunes(new Date(y,m,d))));
+  // Móviles ligadas a la Pascua
+  add(masDias(p,-3)); // Jueves Santo
+  add(masDias(p,-2)); // Viernes Santo
+  add(masDias(p,43)); // Ascensión del Señor
+  add(masDias(p,64)); // Corpus Christi
+  add(masDias(p,71)); // Sagrado Corazón
+  cacheFestivos[y]=set;
+  return set;
+}
+function esFestivo(d){ return festivos(d.getFullYear()).has(`${d.getFullYear()}-${d.getMonth()}-${d.getDate()}`); }
+
+const hoy=(()=>{const d=new Date();d.setHours(0,0,0,0);return d;})();
+const minimo=(()=>{ // primer día agendable respetando la anticipación
+  let d=new Date(hoy),restantes=CONFIG.anticipacionDias;
+  while(restantes>0){ d=masDias(d,1); if(CONFIG.diasHabiles.includes(d.getDay())&&!esFestivo(d)) restantes--; }
+  return d;
+})();
+
+function disponible(d){
+  if(d<minimo) return false;
+  if(!CONFIG.diasHabiles.includes(d.getDay())) return false;
+  return !esFestivo(d);
+}
+function fmtHora(h){
+  const [H,M]=h.split(":").map(Number);
+  const suf=H<12?"a. m.":"p. m.";
+  const h12=H%12===0?12:H%12;
+  return `${h12}:${String(M).padStart(2,"0")} ${suf}`;
+}
+function fmtFechaLarga(d){
+  return `${DIAS[d.getDay()]}, ${d.getDate()} de ${MESES[d.getMonth()]} de ${d.getFullYear()}`;
+}
+
+/* ---- Estado ---- */
+let cursor=new Date(minimo.getFullYear(),minimo.getMonth(),1);
+let fechaSel=null, horaSel=null;
+
+const $=id=>document.getElementById(id);
+
+function pintarCalendario(){
+  $("calMonth").textContent=`${MESES[cursor.getMonth()]} ${cursor.getFullYear()}`;
+  $("prevM").disabled = cursor.getFullYear()===minimo.getFullYear() && cursor.getMonth()<=minimo.getMonth();
+
+  const cont=$("days"); cont.innerHTML="";
+  const primero=new Date(cursor.getFullYear(),cursor.getMonth(),1);
+  const offset=(primero.getDay()+6)%7; // semana inicia en lunes
+  const total=new Date(cursor.getFullYear(),cursor.getMonth()+1,0).getDate();
+
+  for(let i=0;i<offset;i++){
+    const s=document.createElement("div"); s.className="day empty"; cont.appendChild(s);
+  }
+  for(let n=1;n<=total;n++){
+    const d=new Date(cursor.getFullYear(),cursor.getMonth(),n);
+    const b=document.createElement("button");
+    b.type="button"; b.className="day"; b.textContent=n;
+    if(d.getTime()===hoy.getTime()) b.classList.add("today");
+    if(disponible(d)){
+      b.classList.add("free");
+      b.setAttribute("aria-label",fmtFechaLarga(d));
+      if(fechaSel && d.getTime()===fechaSel.getTime()) b.classList.add("sel");
+      b.addEventListener("click",()=>seleccionarFecha(d));
+    }else{
+      b.classList.add("off"); b.disabled=true;
+    }
+    cont.appendChild(b);
+  }
+}
+
+function seleccionarFecha(d){
+  fechaSel=d; horaSel=null;
+  pintarCalendario(); pintarHorarios(); pintarResumen();
+}
+
+function pintarHorarios(){
+  const cont=$("slots"), vacio=$("slotsEmpty");
+  cont.innerHTML="";
+  if(!fechaSel){ vacio.hidden=false; return; }
+  vacio.hidden=true;
+  CONFIG.horarios.forEach(h=>{
+    const b=document.createElement("button");
+    b.type="button"; b.className="slot"+(horaSel===h?" sel":"");
+    b.textContent=fmtHora(h);
+    b.addEventListener("click",()=>{ horaSel=h; pintarHorarios(); pintarResumen(); });
+    cont.appendChild(b);
+  });
+}
+
+function pintarResumen(){
+  const s=$("summary");
+  if(fechaSel&&horaSel){
+    s.hidden=false;
+    s.innerHTML=`Reunión solicitada para el <strong>${fmtFechaLarga(fechaSel)}</strong> a las <strong>${fmtHora(horaSel)}</strong>.`;
+  }else if(fechaSel){
+    s.hidden=false;
+    s.innerHTML=`Fecha elegida: <strong>${fmtFechaLarga(fechaSel)}</strong>. Falta seleccionar la hora.`;
+  }else{
+    s.hidden=true;
+  }
+}
+
+/* ---- Próximas fechas disponibles (hero) ---- */
+function pintarProximas(){
+  const cont=$("nextDates"); cont.innerHTML="";
+  let d=new Date(minimo), n=0;
+  while(n<3){
+    if(disponible(d)){
+      const dd=new Date(d);
+      const b=document.createElement("button");
+      b.type="button"; b.className="chip";
+      b.textContent=`${DIAS[dd.getDay()]} ${dd.getDate()} de ${MESES[dd.getMonth()]}`;
+      b.addEventListener("click",()=>{
+        cursor=new Date(dd.getFullYear(),dd.getMonth(),1);
+        seleccionarFecha(dd);
+        document.getElementById("agenda").scrollIntoView({behavior:"smooth"});
+      });
+      cont.appendChild(b); n++;
+    }
+    d=masDias(d,1);
+  }
+}
+
+/* ---- Envío ---- */
+$("bookForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  const err=$("formError");
+  const v=id=>$(id).value.trim();
+  const problemas=[];
+
+  if(!fechaSel||!horaSel) problemas.push("elija fecha y hora en el calendario");
+  if(!v("f-nombre"))      problemas.push("escriba su nombre");
+  if(!v("f-tel"))         problemas.push("indique un teléfono de contacto");
+  if(v("f-mail") && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v("f-mail"))) problemas.push("revise el correo electrónico");
+  if(!v("f-area"))        problemas.push("seleccione el área del asunto");
+  if(!$("f-ok").checked)  problemas.push("autorice el tratamiento de datos");
+
+  if(problemas.length){
+    err.hidden=false;
+    err.textContent="Para enviar la solicitud: "+problemas.join("; ")+".";
+    err.scrollIntoView({behavior:"smooth",block:"center"});
+    return;
+  }
+  err.hidden=true;
+
+  const texto=
+`*Solicitud de reunión — Legales Gómez García*
+
+*Fecha propuesta:* ${fmtFechaLarga(fechaSel)}
+*Hora:* ${fmtHora(horaSel)}
+*Modalidad:* ${v("f-mod")}
+
+*Nombre:* ${v("f-nombre")}
+*Teléfono:* ${v("f-tel")}${v("f-mail")?`\n*Correo:* ${v("f-mail")}`:""}
+*Área:* ${v("f-area")}
+
+*Descripción:*
+${v("f-msg")||"(No se indicó descripción)"}`;
+
+  conversion(ADS.etiquetaAgenda, 'agenda_reunion');
+  window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(texto)}`,"_blank","noopener");
+});
+
+$("prevM").addEventListener("click",()=>{cursor=new Date(cursor.getFullYear(),cursor.getMonth()-1,1);pintarCalendario();});
+$("nextM").addEventListener("click",()=>{cursor=new Date(cursor.getFullYear(),cursor.getMonth()+1,1);pintarCalendario();});
+
+/* ---- Init ---- */
+$("year").textContent=new Date().getFullYear();
+$("footWa").href=`https://wa.me/${CONFIG.whatsapp}`;
+$("footWa").target="_blank"; $("footWa").rel="noopener";
+$("footWa").addEventListener("click",()=>conversion(ADS.etiquetaContacto,"contacto_whatsapp"));
+document.querySelectorAll('a[href^="tel:"]').forEach(a=>
+  a.addEventListener("click",()=>conversion(ADS.etiquetaLlamada,"llamada_telefono")));
+pintarCalendario(); pintarHorarios(); pintarProximas();
+
+/* ---- Reveal on scroll ---- */
+const io=new IntersectionObserver(es=>{
+  es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } });
+},{rootMargin:"-40px"});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
