@@ -544,6 +544,7 @@ html{scroll-behavior:smooth}
     { "@type": "Person", "name": "Steban Gallego", "jobTitle": "Socio y director jurídico", "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad Libre" } },
     { "@type": "Person", "name": "Manuela González Gallego", "jobTitle": "Socia y abogada", "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad Libre" } },
     { "@type": "Person", "name": "Jaider Patiño López", "jobTitle": "Socio y abogado", "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad Libre" } },
+    { "@type": "Person", "name": "Alejandra Gómez Blandón", "jobTitle": "Auxiliar jurídica corporativa", "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad Libre de Pereira" } },
     { "@type": "Person", "name": "Aura Cristina Cobo", "jobTitle": "Profesional en seguridad y salud en el trabajo", "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad del Quindío" } },
     { "@type": "Person", "name": "Diana Marcela Hernández", "jobTitle": "Auxiliar contable" }
   ]
@@ -793,7 +794,7 @@ html{scroll-behavior:smooth}
             </div>
             <div class="fact">
               <dt>Equipo jurídico</dt>
-              <dd>Cinco abogados y dos auxiliares jurídicos</dd>
+              <dd>Cinco abogados y una auxiliar jurídica</dd>
             </div>
             <div class="fact">
               <dt>Dependencias propias</dt>
@@ -834,7 +835,7 @@ html{scroll-behavior:smooth}
         <div class="stats">
           <div class="stat"><b>23</b><span>Organizaciones acompañadas</span></div>
           <div class="stat"><b>11</b><span>Áreas de práctica propias</span></div>
-          <div class="stat"><b>7</b><span>Profesionales en la firma</span></div>
+          <div class="stat"><b>8</b><span>Profesionales en la firma</span></div>
         </div>
 
         <div class="clientes">
@@ -947,7 +948,17 @@ html{scroll-behavior:smooth}
             </div>
           </article>
           <article class="member">
-            <div class="foto iniciales" aria-hidden="true">AC</div>
+            <div class="foto iniciales" aria-hidden="true">AG</div>
+            <div class="txt">
+              <div class="role">Auxiliar jurídica corporativa</div>
+              <h3>Alejandra Gómez Blandón</h3>
+              <p>Apoyo a la gestión jurídica empresarial y acompañamiento en la implementación
+                 del sistema de compliance.</p>
+              <div class="meta">Universidad Libre de Pereira · Estudios de derecho terminados</div>
+            </div>
+          </article>
+          <article class="member">
+            <div class="foto"><img src="equipo-aura-cristina-cobo.jpg" alt="Retrato de Aura Cristina Cobo" width="520" height="520" loading="lazy"></div>
             <div class="txt">
               <div class="role">Profesional en seguridad y salud en el trabajo</div>
               <h3>Aura Cristina Cobo</h3>
