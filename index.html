@@ -160,6 +160,12 @@ a{color:inherit}
   padding:6px 0;border-bottom:1px solid transparent;transition:color .18s,border-color .18s;
 }
 .nav-links a:hover{color:var(--ink);border-bottom-color:var(--brand)}
+/* Los botones de la barra conservan su propio color (si no, el texto queda ilegible sobre el verde) */
+.nav-links a.btn{padding:9px 16px;white-space:nowrap}
+@media (max-width:400px){.nav-links a.btn{padding:9px 11px}}
+.nav-links a.btn-primary,.nav-links a.btn-primary:hover{color:var(--on-brand);border-bottom-color:transparent}
+.nav-links a.btn-ghost{color:var(--ink);border-bottom-color:var(--line)}
+.nav-links a.btn-ghost:hover{color:var(--brand);border-color:var(--brand)}
 @media (max-width:860px){.nav-links a.hide-sm{display:none}}
 @media (max-width:700px){.nav-links a.hide-xs{display:none}}
 @media (max-width:640px){.nav-in{gap:14px}.nav-links{gap:14px}}
@@ -338,6 +344,13 @@ a{color:inherit}
 .day.sel{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
 .day.sel::after{background:var(--on-brand)}
 .day.today{border-color:var(--line)}
+/* Celulares angostos (360 px y menos): el calendario no debe desbordar la pantalla */
+.sec-body{min-width:0}
+@media (max-width:400px){
+  .pane{padding:18px 14px}
+  .day{min-height:0}
+  .days,.dow{gap:2px}
+}
 
 .cal-legend{
   margin-top:18px;padding-top:14px;border-top:1px solid var(--line-soft);
@@ -463,7 +476,7 @@ html{scroll-behavior:smooth}
   "url": "https://legalesgomezgarcia.com/",
   "logo": "https://legalesgomezgarcia.com/logo.png",
   "image": "https://legalesgomezgarcia.com/og-image.png",
-  "sameAs": ["https://www.instagram.com/legales_gomez/"],
+  "sameAs": ["https://www.instagram.com/legales_gomez/", "https://www.linkedin.com/company/legales-gomez-garcia/"],
   "description": "Firma de abogados con oficina en Pereira, Risaralda. Asesoría jurídica integral y consultoría empresarial permanente para personas naturales y jurídicas, entidades públicas y privadas y propiedades horizontales, con atención en toda Colombia.",
   "slogan": "Abogados institucionales. Asesoría preventiva permanente y defensa contenciosa.",
   "telephone": "+57 312 867 5978",
@@ -559,6 +572,10 @@ html{scroll-behavior:smooth}
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'AW-18399705653');
+  // Google Analytics 4: pegue aquí el ID de medición (empieza por "G-").
+  // Mientras esté vacío no se envía nada a Analytics.
+  var GA4_ID = "G-2DQ6ZGGQYZ";
+  if (GA4_ID) gtag('config', GA4_ID);
 </script>
 </head>
 <body>
@@ -1113,6 +1130,7 @@ html{scroll-behavior:smooth}
           <a href="tel:+573128675978">Llamar · 312 867 5978</a>
           <a href="tel:+573163406591">Llamar · 316 340 6591</a>
           <a href="https://www.instagram.com/legales_gomez/" target="_blank" rel="noopener">Instagram · @legales_gomez</a>
+          <a href="https://www.linkedin.com/company/legales-gomez-garcia/" target="_blank" rel="noopener">LinkedIn · Legales Gómez García</a>
           <a href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+30+de+Agosto+39-83+Pereira" target="_blank" rel="noopener">Av. 30 de Agosto #39-83, Of. 303 · Pereira</a>
           <a href="#agenda">Atención en toda Colombia</a>
         </div>
